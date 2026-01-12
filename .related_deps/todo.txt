@@ -1,0 +1,8 @@
+- You are in go parrquet implementationb which lacks the new huggingffdace "optimized parquet feature" i want you to look int the related deps dir in each implementation how they did it grep for it or check git commit history of them and then iomplemnent it in go. Rust is apparently not ready yet. 
+- read howitworks.md and mockup.txt for information on how it works and its implementation in python 
+- Keep the style of the go project you are in maximize the likelihood of a successful PR i want to contribute this as good first you also will receive huggingface information abiout this new format and how it works
+- research other information as well how it works and how it is implemented online and take it into your plan to implement it 
+- make a detailed plan and steps to implement it at the rigfht location and do it step by step
+- rely ion idioms and style etc from the other related deps and do not hassle to websearch more information
+- atht the end i want a working go implemntation with the same function names classes etc like the related deps and how its done there
+- use hhgh professional golang skill adn style keep the style and make it best and SOTA implementation fastest and secure and enterprise grade
